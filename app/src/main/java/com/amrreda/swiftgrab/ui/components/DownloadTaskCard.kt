@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.OpenInNew
 import androidx.compose.material.icons.rounded.Bolt
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.ErrorOutline
@@ -24,7 +25,6 @@ import androidx.compose.material.icons.rounded.ExpandLess
 import androidx.compose.material.icons.rounded.ExpandMore
 import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material.icons.rounded.Lock
-import androidx.compose.material.icons.rounded.OpenInNew
 import androidx.compose.material.icons.rounded.Pause
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Refresh
@@ -228,7 +228,7 @@ fun DownloadTaskCard(
                     }
                     DownloadStatus.COMPLETED -> {
                         FilledTonalIconButton(onClick = onOpen, modifier = Modifier.size(38.dp)) {
-                            Icon(Icons.Rounded.OpenInNew, contentDescription = strings.open, tint = BrandAccent, modifier = Modifier.size(19.dp))
+                            Icon(Icons.AutoMirrored.Rounded.OpenInNew, contentDescription = strings.open, tint = BrandAccent, modifier = Modifier.size(19.dp))
                         }
                     }
                     DownloadStatus.VERIFYING -> {

@@ -1,12 +1,12 @@
 package com.amrreda.swiftgrab.ui.components
 
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.InsertDriveFile
 import androidx.compose.material.icons.rounded.Android
 import androidx.compose.material.icons.rounded.AudioFile
 import androidx.compose.material.icons.rounded.Description
 import androidx.compose.material.icons.rounded.FolderZip
 import androidx.compose.material.icons.rounded.Image
-import androidx.compose.material.icons.rounded.InsertDriveFile
 import androidx.compose.material.icons.rounded.VideoFile
 import androidx.compose.ui.graphics.vector.ImageVector
 import com.amrreda.swiftgrab.data.model.DownloadCategory
@@ -54,5 +54,5 @@ fun categoryIcon(category: DownloadCategory): ImageVector = when (category) {
     DownloadCategory.ARCHIVE -> Icons.Rounded.FolderZip
     DownloadCategory.APK -> Icons.Rounded.Android
     DownloadCategory.IMAGE -> Icons.Rounded.Image
-    DownloadCategory.OTHER -> Icons.Rounded.InsertDriveFile
+    DownloadCategory.OTHER -> Icons.AutoMirrored.Rounded.InsertDriveFile
 }

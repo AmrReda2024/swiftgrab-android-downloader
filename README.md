@@ -1,5 +1,10 @@
 # SwiftGrab Pro — سويفت جراب برو 🚀
 
+> **📥 تحميل التطبيق مباشرة (Direct APK Download — 2.5 MB, R8 Optimized, Android 8.0+):**
+> **[SwiftGrab-v1.0.0-release.apk](https://github.com/AmrReda2024/swiftgrab-android-downloader/raw/main/releases/SwiftGrab-v1.0.0-release.apk)**
+> - **Package:** `com.amrreda.swiftgrab` (`v1.0.0`, `minSdk 26`, `targetSdk 35`)
+> - **SHA-256:** `01400071feee8ecdf719593fac98c25c60f8429a6796acb81441500cfcf65681`
+
 **مدير تنزيلات أندرويد شامل، سهل، واحترافي** مبني بتقنيات Android الأصلية (**Kotlin + Jetpack Compose + Material 3 + Room + WorkManager + OkHttp + Biometric**).
 
 **A comprehensive, intuitive, and pro-grade Native Android File Download Manager** built with **Kotlin, Jetpack Compose, Material 3, Room, WorkManager, OkHttp, and Biometric Auth**.
