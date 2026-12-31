@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle outer glow ring -->
+    <path
+        android:pathData="M54,23 A31,31 0 1,0 54,85 A31,31 0 1,0 54,23 Z"
+        android:fillColor="#1A38BDF8"
+        android:strokeWidth="2.5"
+        android:strokeColor="#6638BDF8" />
+    <!-- Sleek down arrow shaft with lightning cut -->
+    <path
+        android:pathData="M48,30 L60,30 L56.5,47 L67,47 L54,67 L41,47 L49,47 Z"
+        android:fillColor="#FFFFFFFF" />
+    <!-- Cyan speed chevron -->
+    <path
+        android:pathData="M43,53 L54,70 L65,53 L69,53 L54,75 L39,53 Z"
+        android:fillColor="#FF38BDF8" />
+    <!-- Base dock tray -->
+    <path
+        android:pathData="M34,74 L38,74 L38,77 L70,77 L70,74 L74,74 L74,79 C74,80.65 72.65,82 71,82 L37,82 C35.35,82 34,80.65 34,79 Z"
+        android:fillColor="#FFFFFFFF" />
+</vector>

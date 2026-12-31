@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SwiftGrab Pro</string>
+    <string name="channel_downloads_name">Active Downloads</string>
+    <string name="channel_downloads_desc">Progress and controls for active file downloads</string>
+    <string name="channel_completed_name">Completed Downloads</string>
+    <string name="channel_completed_desc">Notifications when downloads finish or fail</string>
+    <string name="action_pause_all">Pause All</string>
+    <string name="action_resume_all">Resume</string>
+    <string name="action_cancel_all">Cancel</string>
+    <string name="action_open">Open</string>
+</resources>
